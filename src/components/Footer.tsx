@@ -92,7 +92,7 @@ export default function Footer() {
               </Link>
 
               <a
-                href="https://bhokto.com.bd/pay/thequransite"
+                href="https://www.supportkori.com/thequransite"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-sm text-yellow-300 transition hover:text-yellow-200"

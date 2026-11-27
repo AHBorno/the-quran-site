@@ -151,7 +151,7 @@ export default function Navbar() {
             Explore Apps
           </Link>
 	<a
-  href="https://bhokto.com.bd/pay/thequransite"
+  href="https://www.supportkori.com/thequransite"
   target="_blank"
   rel="noopener noreferrer"
   onClick={closeMenu}
