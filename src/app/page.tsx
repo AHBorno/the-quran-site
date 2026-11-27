@@ -622,7 +622,7 @@ export default function Home() {
   </Link>
 
   <a
-    href="https://bhokto.com.bd/pay/thequransite"
+    href="https://www.supportkori.com/thequransite"
     target="_blank"
     rel="noopener noreferrer"
     className="inline-flex min-h-11 items-center justify-center rounded-full border border-yellow-300/20 bg-yellow-300/5 px-6 text-sm font-semibold text-yellow-300 transition duration-300 hover:border-yellow-300/35 hover:bg-yellow-300/10"
@@ -761,7 +761,7 @@ export default function Home() {
             </Link>
 
             <a
-              href="https://bhokto.com.bd/pay/thequransite"
+              href="https://www.supportkori.com/thequransite"
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-yellow-300/20 bg-yellow-300/5 px-7 text-sm font-medium text-yellow-300 transition-all duration-300 hover:-translate-y-0.5 hover:border-yellow-300/35 hover:bg-yellow-300/10"
