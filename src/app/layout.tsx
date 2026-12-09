@@ -109,6 +109,13 @@ export default function RootLayout({
         <Navbar />
         {children}
         <Footer />
+<script
+  src="https://www.supportkori.com/widget.js"
+  data-id="thequransite"
+  data-message="Support thequransite"
+  data-color="#FFDD00"
+  data-position="right"
+></script>
       </body>
     </html>
   );
