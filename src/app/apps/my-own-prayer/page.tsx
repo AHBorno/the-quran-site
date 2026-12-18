@@ -100,7 +100,7 @@ const versions = [
       "Added Local Prayer Timings with new widget.",
       "Added Notification Priority in settings.",
       "Added Sign-in option to save preferences and local timings in the cloud.",
-	"Added "Notification Priority" Quick Settings panel tile.",
+	"Added Notification Priority Quick Settings panel tile.",
 	"Added toggle to disable the tips notifications in settings.",
 	"Added setup screen for first time users.",
 	"Fixed Prayer card wallpaper on Light Theme.",
