@@ -3,8 +3,8 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description:
-    "Read the Privacy Policy for The Quran Site, including information about website data, cookies, advertising, third-party services, software, and user privacy.",
+description:
+  "Read The Quran Site's Privacy Policy, covering website information, cookies, advertising, third-party services, software applications, Google Sign-In, and cloud data synchronization.",
   keywords: [
     "The Quran Site privacy policy",
     "privacy policy",
@@ -133,45 +133,48 @@ const sections = [
     ],
   },
   {
-    number: "12",
-    title: "Google Sign-In & Cloud Synchronization",
-    content: [
-      "Some of the apps provide an optional Google Sign-In feature that allows users to authenticate their accounts and synchronize supported saved application data across multiple devices.",
-      "<b>Authentication and Account Information</b>",
-	"The apps use Google Sign-In through Firebase Authentication to authenticate users.",
-	"The application uses the Firebase Authentication User ID (UID), a unique identifier assigned to each authenticated user, to associate synchronized application data with the correct account.",
-	"<pre>The application uses this identifier for:
-	• Identifying authenticated users.
-	• Associating saved application data with user accounts.
-	• Retrieving and synchronizing saved data across devices.
-	• Managing authenticated user sessions.</pre>",
-	"The application does not intentionally use Google account display names, email addresses, or profile pictures as part of its account synchronization functionality.",
-	"<b>Cloud Storage and Synchronization</b>",
-	"My Own Prayer uses Google Firebase Cloud Firestore to store and synchronize supported saved application data.",
-	"When users sign in, supported saved data is associated with their Firebase Authentication UID. This allows users to access their synchronized information when signing in on another supported device.",
-	"<b>Purpose of Data Processing</b>",
-	"<pre>The information described in this section is processed for the following purposes:
-	• Providing Google-based authentication.
-	• Maintaining user accounts and authentication sessions.
-	• Synchronizing saved application data.
-	• Restoring saved information across devices.
-	• Protecting the integrity and security of user accounts.",
-	"<b>Third-Party Services</b>",
-	"<pre>My Own Prayer uses the following services provided by Google:
-	• Google Sign-In – For user authentication.
-	• Firebase Authentication – For authentication and account management.
-	• Firebase Cloud Firestore – For cloud storage and data synchronization.</pre>",
-	"These services may process technical information required to operate, secure, maintain, and improve their services, in accordance with Google's applicable privacy policies and service terms.",
-	"<b>Data Security</b>",
-	"We rely on Firebase's security infrastructure and appropriate access controls to protect authenticated accounts and synchronized information. Data transmitted through Firebase services is encrypted in transit.",
-	"<b>Account Sign-Out and Data Deletion</b>",
-	"Users can sign out of their My Own Prayer account at any time.",
-	"Signing out only ends the authenticated session. It does not automatically delete the Firebase Authentication account or previously synchronized information stored in Cloud Firestore.",
-	"Users who wish to request deletion of their account and associated synchronized information may contact us through the contact mechanism provided in this Privacy Policy.",
-	"<b>Optional Google Sign-In</b>",
-	"Google Sign-In is optional. Users can continue using available application features without signing in. However, cloud synchronization requires authentication through a supported account.",
-    ],
-  },
+  number: "12",
+  title: "My Own Prayer – Google Sign-In & Cloud Synchronization",
+  content: [
+    "My Own Prayer provides an optional Google Sign-In feature that allows users to authenticate their accounts and synchronize supported saved application data across multiple devices.",
+
+    "Authentication and Account Information",
+
+    "The application uses Google Sign-In through Firebase Authentication. It uses the Firebase Authentication User ID (UID), a unique identifier assigned to each authenticated user, to associate synchronized application data with the correct account.",
+
+    "The Firebase UID is used to identify authenticated users, associate saved application data with their accounts, retrieve synchronized information across devices, and manage authenticated sessions.",
+
+    "The application uses the Firebase UID for its account synchronization functionality rather than using Google account display names, email addresses, or profile pictures as application profile information. Google and Firebase may nevertheless process additional technical and authentication-related information as necessary to provide their services.",
+
+    "Cloud Storage and Synchronization",
+
+    "My Own Prayer uses Google Firebase Cloud Firestore to store and synchronize supported saved application data. This information is associated with the user's Firebase Authentication UID so that users can access their synchronized data when signing in on another supported device.",
+
+    "Purpose of Data Processing",
+
+    "The information is processed for authentication, account identification, cloud synchronization, restoration of saved application data across devices, and account security.",
+
+    "Third-Party Services",
+
+    "My Own Prayer uses the following Google services: Google Sign-In for authentication, Firebase Authentication for account management and authentication, and Firebase Cloud Firestore for cloud storage and synchronization.",
+
+    "These services may process technical information necessary to operate, secure, maintain, and provide their functionality. Their processing practices are subject to Google's applicable privacy policies and service terms.",
+
+    "Data Security",
+
+    "We rely on Firebase's security infrastructure and appropriate access controls to protect authenticated accounts and synchronized information. Data transmitted through Firebase services is encrypted in transit.",
+
+    "Account Sign-Out and Data Deletion",
+
+    "Users can sign out of their My Own Prayer account at any time. Signing out only ends the authenticated session. It does not automatically delete the Firebase Authentication account or previously synchronized information stored in Cloud Firestore.",
+
+    "Users who wish to request deletion of their My Own Prayer account and associated personal data can contact us at ashiqul2699@gmail.com. Such requests will be handled manually until an account deletion facility is implemented. Deletion requests will be processed subject to applicable legal requirements and legitimate data retention obligations.",
+
+    "Optional Google Sign-In",
+
+    "Google Sign-In is optional. Users can continue using available application features without signing in. However, cloud synchronization requires authentication through Google Sign-In."
+  ],
+},
 {
     number: "13",
     title: "Changes to this Privacy Policy",
@@ -215,7 +218,7 @@ export default function PrivacyPage() {
             </p>
 
             <div className="mt-7 inline-flex rounded-full border border-emerald-400/15 bg-emerald-400/5 px-4 py-2 text-sm text-emerald-300">
-              Last updated: October 7, 2026
+              Last updated: December 19, 2026
             </div>
           </div>
         </div>
