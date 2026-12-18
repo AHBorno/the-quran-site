@@ -93,12 +93,30 @@ const features = [
 ];
 
 const versions = [
-  {
-    version: "1.6 Beta",
+{
+    version: "1.7 Beta",
     details: [
       "Enhanced UI.",
       "Added Local Prayer Timings with new widget.",
       "Added Notification Priority in settings.",
+      "Added Sign-in option to save preferences and local timings in the cloud.",
+	"Added "Notification Priority" Quick Settings panel tile.",
+	"Added toggle to disable the tips notifications in settings.",
+	"Added setup screen for first time users.",
+	"Fixed Prayer card wallpaper on Light Theme.",
+	"New widget.",
+	"Past and future prayer timings in Hijri Calender.",
+	"Pitch Black background when battery saver is on.",
+	"Hijri calendar auto moon sighting adjustment fixed.",
+	
+    ],
+  },
+  {
+    version: "1.6 Beta",
+    details: [
+      "Bug fixes.",
+      "UI optimizations & new animation.",
+      "Notification optimizations.",
       "Fixed Tasbeeh Counter popping glitch.",
     ],
   },
@@ -271,7 +289,7 @@ export default function MyOwnPrayerPage() {
           <div className="mt-10 grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr]">
             <div>
               <div className="mb-5 inline-flex items-center rounded-full border border-emerald-400/15 bg-[#0a231b] px-3 py-1.5 text-xs font-medium text-emerald-300">
-                Android · v1.6 Beta
+                Android · v1.7 Beta
               </div>
 
               <h1 className="max-w-3xl text-4xl font-semibold tracking-tight text-emerald-50 sm:text-5xl lg:text-6xl">
@@ -293,7 +311,7 @@ export default function MyOwnPrayerPage() {
 
               <div className="mt-8 flex flex-wrap gap-3">
                 <a
-                  href="https://github.com/AHBorno/My-Own-Prayer/releases/download/v1.6-beta/My.Own.Prayer.apk"
+                  href="https://github.com/AHBorno/My-Own-Prayer/releases/download/v1.7-beta/My.Own.Prayer.apk"
                   className="inline-flex min-h-11 items-center justify-center rounded-full bg-[#34d399] px-6 text-sm font-semibold text-[#051913] transition hover:bg-[#6ee7b7]"
                 >
                   Download APK

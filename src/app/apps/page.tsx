@@ -33,7 +33,7 @@ const apps = [
   {
     name: "My Own Prayer",
     platform: "Android",
-    version: "v1.6 Beta",
+    version: "v1.7 Beta",
     category: "Prayer & Daily Practice",
     description:
       "A prayer reminder and Qibla finder designed to help manage prayer times and everyday Islamic practices.",

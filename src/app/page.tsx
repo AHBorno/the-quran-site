@@ -50,7 +50,7 @@ const products = [
   {
     name: "My Own Prayer",
     type: "Android App",
-    version: "v1.4 Beta",
+    version: "v1.7 Beta",
     description:
       "A prayer reminder and Qibla finder designed to help manage daily prayer routines with useful Islamic tools.",
     features: [
