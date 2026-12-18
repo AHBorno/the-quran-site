@@ -134,21 +134,21 @@ const sections = [
   },
   {
   number: "12",
-  title: "My Own Prayer – Google Sign-In & Cloud Synchronization",
+  title: "Google Sign-In & Cloud Synchronization",
   content: [
-    "My Own Prayer provides an optional Google Sign-In feature that allows users to authenticate their accounts and synchronize supported saved application data across multiple devices.",
+    "Some of the apps provide an optional Google Sign-In feature that allows users to authenticate their accounts and synchronize supported saved application data across multiple devices.",
 
     "Authentication and Account Information",
 
-    "The application uses Google Sign-In through Firebase Authentication. It uses the Firebase Authentication User ID (UID), a unique identifier assigned to each authenticated user, to associate synchronized application data with the correct account.",
+    "The apps use Google Sign-In through Firebase Authentication. It uses the Firebase Authentication User ID (UID), a unique identifier assigned to each authenticated user, to associate synchronized application data with the correct account.",
 
     "The Firebase UID is used to identify authenticated users, associate saved application data with their accounts, retrieve synchronized information across devices, and manage authenticated sessions.",
 
-    "The application uses the Firebase UID for its account synchronization functionality rather than using Google account display names, email addresses, or profile pictures as application profile information. Google and Firebase may nevertheless process additional technical and authentication-related information as necessary to provide their services.",
+    "The apps use the Firebase UID for its account synchronization functionality rather than using Google account display names, email addresses, or profile pictures as application profile information. Google and Firebase may nevertheless process additional technical and authentication-related information as necessary to provide their services.",
 
     "Cloud Storage and Synchronization",
 
-    "My Own Prayer uses Google Firebase Cloud Firestore to store and synchronize supported saved application data. This information is associated with the user's Firebase Authentication UID so that users can access their synchronized data when signing in on another supported device.",
+    "The apps use Google Firebase Cloud Firestore to store and synchronize supported saved application data. This information is associated with the user's Firebase Authentication UID so that users can access their synchronized data when signing in on another supported device.",
 
     "Purpose of Data Processing",
 
@@ -156,7 +156,7 @@ const sections = [
 
     "Third-Party Services",
 
-    "My Own Prayer uses the following Google services: Google Sign-In for authentication, Firebase Authentication for account management and authentication, and Firebase Cloud Firestore for cloud storage and synchronization.",
+    "The apps use the following Google services: Google Sign-In for authentication, Firebase Authentication for account management and authentication, and Firebase Cloud Firestore for cloud storage and synchronization.",
 
     "These services may process technical information necessary to operate, secure, maintain, and provide their functionality. Their processing practices are subject to Google's applicable privacy policies and service terms.",
 
@@ -166,9 +166,9 @@ const sections = [
 
     "Account Sign-Out and Data Deletion",
 
-    "Users can sign out of their My Own Prayer account at any time. Signing out only ends the authenticated session. It does not automatically delete the Firebase Authentication account or previously synchronized information stored in Cloud Firestore.",
+    "Users can sign out of their account at any time. Signing out only ends the authenticated session. It does not automatically delete the Firebase Authentication account or previously synchronized information stored in Cloud Firestore.",
 
-    "Users who wish to request deletion of their My Own Prayer account and associated personal data can contact us at ashiqul2699@gmail.com. Such requests will be handled manually until an account deletion facility is implemented. Deletion requests will be processed subject to applicable legal requirements and legitimate data retention obligations.",
+    "Users who wish to request deletion of their account and associated personal data can contact us at ashiqul2699@gmail.com. Such requests will be handled manually until an account deletion facility is implemented. Deletion requests will be processed subject to applicable legal requirements and legitimate data retention obligations.",
 
     "Optional Google Sign-In",
 
