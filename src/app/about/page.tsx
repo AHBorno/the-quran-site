@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Learn about The Quran Site, an independent software and technology project creating useful digital tools for Quran learning, prayer, and everyday Islamic activities.",
+    "Learn about The Quran Site, an software and technology project creating useful digital tools for Quran learning, prayer, and everyday Islamic activities.",
   keywords: [
     "The Quran Site",
     "about The Quran Site",
@@ -12,19 +12,19 @@ export const metadata: Metadata = {
     "Islamic technology",
     "Quran software developer",
     "Islamic apps developer",
-    "independent software developer",
+    "software developer",
   ],
   openGraph: {
     type: "website",
     title: "About The Quran Site",
     description:
-      "Learn about the independent developer, projects, and approach behind The Quran Site.",
+      "Learn about the developer, projects, and approach behind The Quran Site.",
   },
   twitter: {
     card: "summary_large_image",
     title: "About The Quran Site",
     description:
-      "Learn about the independent developer, projects, and approach behind The Quran Site.",
+      "Learn about the developer, projects, and approach behind The Quran Site.",
   },
 };
 
@@ -77,7 +77,7 @@ export default function AboutPage() {
             </h1>
 
             <p className="mt-6 max-w-2xl text-lg leading-8 text-[#a7b8b1]">
-              The Quran Site is an independent software project focused on
+              The Quran Site is an software project focused on
               creating simple and useful digital tools around Quran learning,
               Islamic practices, and technology.
             </p>
@@ -161,7 +161,7 @@ export default function AboutPage() {
               {
                 title: "Islamic Software",
                 description:
-                  "Independent software projects exploring practical uses of technology for beneficial Islamic activities.",
+                  "Projects exploring practical uses of technology for beneficial Islamic activities.",
               },
             ].map((item) => (
               <div
@@ -244,7 +244,7 @@ export default function AboutPage() {
                     </h3>
 
                     <p className="mt-2 text-sm text-emerald-300">
-                      Independent software & application developer
+                      Software & application developer
                     </p>
                   </div>
                 </div>
