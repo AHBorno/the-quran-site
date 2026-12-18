@@ -47,22 +47,7 @@ export const metadata: Metadata = {
 };
 
 const products = [
-  {
-    name: "My Own Prayer",
-    type: "Android App",
-    version: "v1.7 Beta",
-    description:
-      "A prayer reminder and Qibla finder designed to help manage daily prayer routines with useful Islamic tools.",
-    features: [
-      "Prayer times & notifications",
-      "Qibla Finder",
-      "Nafl & forbidden prayer times",
-      "Nearby Mosque Finder",
-    ],
-    href: "/apps/my-own-prayer",
-    accent: "emerald",
-  },
-  {
+   {
     name: "My Own Quran",
     type: "Windows Software",
     version: "v1.6 Beta",
@@ -75,8 +60,23 @@ const products = [
       "Simple learning-focused interface",
     ],
     href: "/software/my-own-quran",
-    accent: "yellow",
+    accent: "emerald",
   },
+	{
+    name: "My Own Prayer",
+    type: "Android App",
+    version: "v1.7 Beta",
+    description:
+      "A prayer reminder and Qibla finder designed to help manage daily prayer routines with useful Islamic tools.",
+    features: [
+      "Prayer times & notifications",
+      "Qibla Finder",
+      "Nafl & forbidden prayer times",
+      "Nearby Mosque Finder",
+    ],
+    href: "/apps/my-own-prayer",
+    accent: "yellow",
+  }, 
   {
     name: "LearnQuran",
     type: "Windows Software",
